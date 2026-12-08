@@ -6,13 +6,13 @@
 
 ### Digital twin for automotive component plants
 
-https://github.com/user-attachments/assets/a51bc8e4-4ff1-4a8d-918f-04bd7440804c
+https://github.com/user-attachments/assets/19b8e5fb-24fd-4158-884f-3b4e42168249
 
 *1 min 31 s, with voice-over. Turn the sound on. Simulated plant.*
 
 ### Digital twin for pharma quality
 
-https://github.com/user-attachments/assets/2d9f4695-15e7-4baf-869f-dd109226f293
+https://github.com/user-attachments/assets/92e05c80-e004-4123-bc25-bf222f4ccc9f
 
 *1 min 21 s, with voice-over. Simulated plant.*
 
