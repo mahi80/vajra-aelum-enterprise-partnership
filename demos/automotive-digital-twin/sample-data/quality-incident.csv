@@ -1,0 +1,2 @@
+case_id,part_id,supplier_lot,inspection_station,samples_checked,samples_flagged,defect,severity,status
+Q-NCR-2048,BRKT-204,SUP-771,QC-04,120,6,Weld porosity,Major,Synthetic demo only
