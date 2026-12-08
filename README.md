@@ -54,6 +54,7 @@ Initial automotive prospecting geography: Faridabad–Manesar–Gurugram, follow
 | [Joint GTM playbook](docs/09-joint-go-to-market.md) | Target buyers, sales motion and pipeline process |
 | [Executive pitch](docs/10-executive-pitch.md) | 10-slide meeting narrative |
 | [Demo storyboard](docs/11-demo-storyboard.md) | A credible automotive demonstration sequence |
+| [Automotive digital twin demo](demos/automotive-digital-twin/README.md) | Interactive scripted concept demo, synthetic data and walkthrough |
 | [Decision log](DECISIONS.md) | Current working assumptions and decisions |
 | [Open questions](OPEN-QUESTIONS.md) | Items to agree before signing or starting a pilot |
 
