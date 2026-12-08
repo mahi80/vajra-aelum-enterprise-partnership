@@ -30,7 +30,7 @@
 
 **Effort to put a real plant in:** about 1–2 weeks from the plant's exports. It is a twin of the process and its quality records, not a CAD or physics model.
 
-Demo videos: see the [README](../README.md#watch-the-digital-twin). Twin code: [mahi80/AutomotiveManufacturing](https://github.com/mahi80/AutomotiveManufacturing).
+Demo videos: see the [README](../README.md#watch-the-digital-twin).
 
 ## "How do you collect data?"
 

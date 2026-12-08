@@ -15,7 +15,7 @@
 
 https://github.com/user-attachments/assets/8c56736b-1e4c-497c-9323-872738c9cfdf
 
-*1 min 31 s, with voice-over. Turn the sound on. Simulated plant; built in [Assay](https://github.com/mahi80/AutomotiveManufacturing).*
+*1 min 31 s, with voice-over. Turn the sound on. Simulated plant.*
 
 ### Digital twin for pharma quality
 
@@ -23,7 +23,7 @@ https://github.com/user-attachments/assets/5d6988b9-847e-4234-80ae-53b10bc46278
 
 *1 min 21 s, with voice-over. Simulated plant.*
 
-How Vajra, Assay and Aelum take this to market: [go-to-market plan](docs/12-go-to-market-vajra-assay-aelum.md).
+How Vajra and Aelum take this to market: [go-to-market plan](docs/12-go-to-market-vajra-aelum.md).
 
 ---
 
@@ -73,7 +73,7 @@ Initial automotive prospecting geography: Faridabad–Manesar–Gurugram, follow
 | [Executive pitch](docs/10-executive-pitch.md) | 10-slide meeting narrative |
 | [Demo storyboard](docs/11-demo-storyboard.md) | A credible automotive demonstration sequence |
 | [Automotive digital twin demo](demos/automotive-digital-twin/README.md) | Interactive scripted concept demo, synthetic data and walkthrough |
-| [Go to market: Vajra, Assay, Aelum](docs/12-go-to-market-vajra-assay-aelum.md) | Offer ladder, what's in it for Aelum and plants, first 90 days |
+| [Go to market: Vajra and Aelum](docs/12-go-to-market-vajra-aelum.md) | Offer ladder, what's in it for Aelum and plants, first 90 days |
 | [Aelum FAQ](docs/13-aelum-faq.md) | What Aelum gets, is the twin ready, how data is collected |
 | [Decision log](DECISIONS.md) | Current working assumptions and decisions |
 | [Open questions](OPEN-QUESTIONS.md) | Items to agree before signing or starting a pilot |
