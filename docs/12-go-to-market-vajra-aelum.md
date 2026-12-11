@@ -59,6 +59,7 @@ What the plant keeps: every decision on disposition, process change, safety or t
 | | Detail |
 |---|---|
 | A new offer for existing accounts | A governed AI workflow for plant and quality heads, without building an agent platform |
+| Fits the ServiceNow practice | Vajra is designed to feed ServiceNow's quality workflow, with Aelum building the connector. Not built yet: see [Vajra and ServiceNow](14-vajra-and-servicenow.md) |
 | Easy first meeting | A free X-ray and a 90-second video, not a sales deck |
 | Services revenue | 80% of implementation, 70% of custom integration (hypothesis) |
 | Recurring revenue | 25% of platform subscription on accounts Aelum brings and supports (hypothesis) |
@@ -101,6 +102,7 @@ What the plant keeps: every decision on disposition, process change, safety or t
 | Vajra multi-agent platform (AgentCollab) | Built; agent runs on real customer work not yet validated |
 | Vajra 8D/CAPA workflow pack | Proposed; to configure in the pilot |
 | ERP/QMS/MES connectors | Not built; the pilot starts from exports |
+| ServiceNow connector | Not built; Vajra has never been connected to a ServiceNow instance |
 | Pharma intake (deviation, OOS, change control), GxP validation | Not built |
 | Any customer, any AI-lab buyer | None yet |
 

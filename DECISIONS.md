@@ -18,6 +18,7 @@ This file records the current working assumptions. Update it after each founder/
 | Equity | No initial equity exchange | Recommendation |
 | Pilot | Automotive supplier-quality NCR to draft 8D/CAPA | Proposed scope |
 | Initial geography | Faridabad–Manesar–Gurugram; later Pune–Chakan | Proposed GTM focus |
+| ServiceNow | Vajra complements ServiceNow. ServiceNow or the customer's QMS stays the system of record, and the connector is scoped with Aelum ([Vajra and ServiceNow](docs/14-vajra-and-servicenow.md)) | Proposed; not built |
 
 ## Change control
 

@@ -54,6 +54,7 @@ Demo videos: see the [README](../README.md#watch-the-digital-twin).
 |---|---|
 | "Any customer reference?" | "Not yet. You would be part of the first one." |
 | "Who builds the integrations?" | "Aelum's team, with our specifications. That is Aelum's services revenue." |
+| "How does this fit our ServiceNow work?" | "ServiceNow runs the workflow, Vajra does the investigation, and your team builds the connector. Nothing is connected yet." See [Vajra and ServiceNow](14-vajra-and-servicenow.md). |
 | "Can it run on-premises?" | "The pilot runs on exports. The deployment model is agreed per client." |
 | "What do you need from us?" | "A sponsor, 10 target plants, 3 demo meetings in the first month." |
 

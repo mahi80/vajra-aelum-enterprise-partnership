@@ -4,6 +4,7 @@
 - Who is the executive sponsor?
 - Who owns manufacturing accounts and partner alliances?
 - Which automotive accounts have a current quality/operations problem and a willing sponsor?
+- Which manufacturing accounts run ServiceNow, and which of them use its quality application?
 - Does Aelum approve “Vajra powered by Aelum” and under what brand rules?
 - Which Aelum delivery resources can participate in discovery and pilot?
 
@@ -20,6 +21,7 @@
 - Where must the solution run: SaaS, customer cloud, private environment or hybrid?
 - What identity, network, encryption, retention and audit requirements apply?
 - Which integrations can be proven in the pilot and which are roadmap items?
+- For accounts on ServiceNow: which connection route comes first (REST, A2A or MCP), and on which instance is it tested? See [Vajra and ServiceNow](docs/14-vajra-and-servicenow.md).
 
 ## Commercial
 - Who contracts with and invoices the customer?

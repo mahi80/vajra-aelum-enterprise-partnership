@@ -5,7 +5,7 @@
 > **Proposed positioning:** **Vajra — Enterprise AI Workforce, powered by Aelum**  
 > **From AI assistance to governed AI execution.**
 
-**Status:** Confidential discussion draft · 9 December 2026  
+**Status:** Confidential discussion draft · 11 December 2026  
 **Repository:** Partnership proposal, solution blueprints, pilot plan and go-to-market working material  
 **Product codebase:** [AgentCollab](https://github.com/mahi80/AgentCollab) · **Product experience:** [app.vajra.ink](https://app.vajra.ink)
 
@@ -77,6 +77,7 @@ Initial automotive prospecting geography: Faridabad–Manesar–Gurugram, follow
 | [Automotive digital twin demo](demos/automotive-digital-twin/README.md) | Interactive scripted concept demo, synthetic data and walkthrough |
 | [Go to market: Vajra and Aelum](docs/12-go-to-market-vajra-aelum.md) | Offer ladder, what's in it for Aelum and plants, first 90 days |
 | [Aelum FAQ](docs/13-aelum-faq.md) | What Aelum gets, is the twin ready, how data is collected |
+| [Vajra and ServiceNow](docs/14-vajra-and-servicenow.md) | How Vajra fits Aelum's ServiceNow practice: who does what, how the systems could connect, what is not built |
 | [Decision log](DECISIONS.md) | Current working assumptions and decisions |
 | [Open questions](OPEN-QUESTIONS.md) | Items to agree before signing or starting a pilot |
 
