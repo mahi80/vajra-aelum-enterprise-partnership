@@ -5,7 +5,7 @@
 > **Proposed positioning:** **Vajra — Enterprise AI Workforce, powered by Aelum**  
 > **From AI assistance to governed AI execution.**
 
-**Status:** Confidential discussion draft · 11 December 2026  
+**Status:** Confidential discussion draft · 12 December 2026  
 **Repository:** Partnership proposal, solution blueprints, pilot plan and go-to-market working material  
 **Product codebase:** [AgentCollab](https://github.com/mahi80/AgentCollab) · **Product experience:** [app.vajra.ink](https://app.vajra.ink)
 

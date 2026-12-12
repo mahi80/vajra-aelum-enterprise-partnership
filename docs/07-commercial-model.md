@@ -1,6 +1,6 @@
 # 07 · Commercial model and negotiation principles
 
-> All figures below are illustrative negotiation hypotheses, not approved quotations, market benchmarks or commitments. Final economics depend on customer scope, delivery ownership, support, taxes and cost allocation.
+> All figures below are illustrative negotiation hypotheses, not approved quotations, market benchmarks or commitments. Money figures are in US dollars. Final economics depend on customer scope, delivery ownership, support, taxes and cost allocation.
 
 ## Partnership form
 
@@ -35,10 +35,10 @@ These splits should apply only to clearly defined net collected revenue, not aut
 
 | Customer segment | Indicative annual platform range |
 |---|---:|
-| Small component manufacturer | ₹5–8 lakh |
-| Mid-sized plant | ₹12–20 lakh |
-| Tier-1 supplier / complex site | ₹25–50 lakh |
-| Multi-plant enterprise | ₹50 lakh–₹2 crore |
+| Small component manufacturer | $5,400–8,600 |
+| Mid-sized plant | $13,000–22,000 |
+| Tier-1 supplier / complex site | $27,000–54,000 |
+| Multi-plant enterprise | $54,000–216,000 |
 
 These are internal hypotheses for packaging and discovery, not validated willingness-to-pay or public list prices. Price should be based on number of sites, workflows, users, integrations, deployment model, security requirements, support and usage.
 
@@ -48,12 +48,12 @@ Implementation and integration services should be separately scoped and priced.
 
 | Item | Assumption | Revenue |
 |---|---:|---:|
-| Platform subscriptions | 5 × ₹15 lakh | ₹75 lakh |
-| Implementations | 5 × ₹8 lakh | ₹40 lakh |
-| Custom integrations | Aggregate | ₹25 lakh |
-| **Total** | | **₹1.40 crore** |
+| Platform subscriptions | 5 × $16,200 | $81,000 |
+| Implementations | 5 × $8,600 | $43,000 |
+| Custom integrations | Aggregate | $27,000 |
+| **Total** | | **$151,000** |
 
-This is a scenario only. It assumes five subscription wins and associated services; it is not a pipeline or revenue commitment. Platform ARR is ₹75 lakh in this example and must not be conflated with services revenue.
+This is a scenario only. It assumes five subscription wins and associated services; it is not a pipeline or revenue commitment. Platform ARR is $81,000 in this example and must not be conflated with services revenue.
 
 ## Commercial guardrails
 

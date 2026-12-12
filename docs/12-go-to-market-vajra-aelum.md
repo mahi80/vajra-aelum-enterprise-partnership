@@ -35,8 +35,8 @@ Both show the Vajra digital twin. Everything in them is simulated.
 |---|---|---|---|---|
 | **0. Demo** | The video, then a live twin walkthrough on a simulated fastener and moulding plant | Free | 45 minutes with the plant head and quality head | Aelum books, Mahendra demos |
 | **1. Quality X-ray** (2–3 weeks) | Their last 20–30 closed complaints/8Ds read and mapped: repeat root causes, cases closed without a real cause, cost of poor quality, their own plant shown in the twin. Plus the QMS document kit (IATF 16949, ISO 9001, ISO 14001) | Free, or credited against the pilot | Exports (Excel/PDF), anonymised on their PC; 2 hours of the quality head | Mahendra builds, Aelum runs the readout |
-| **2. Pilot** (90 days) | Vajra drafting 8Ds for one workflow (customer complaint or supplier rejection), with the twin showing evidence and the lots to hold | ₹5–10 lakh fixed | One process owner, read-only extracts, a baseline | Joint, per [90-day plan](05-90-day-pilot.md) |
-| **3. Annual** | Platform subscription, more lines and workflows, ERP/QMS feeds | ₹5–50 lakh a year by size, plus services | Renewal | Aelum owns the account, Vajra the product |
+| **2. Pilot** (90 days) | Vajra drafting 8Ds for one workflow (customer complaint or supplier rejection), with the twin showing evidence and the lots to hold | US$5,400–11,000 fixed | One process owner, read-only extracts, a baseline | Joint, per [90-day plan](05-90-day-pilot.md) |
+| **3. Annual** | Platform subscription, more lines and workflows, ERP/QMS feeds | US$5,400–54,000 a year by size, plus services | Renewal | Aelum owns the account, Vajra the product |
 | **Optional: data licence** | Revenue share when their anonymised closed cases are licensed to AI labs as training and evaluation data | Plant earns, does not pay | A separate, opt-in agreement | Vajra |
 
 The free X-ray is the door opener: it costs the plant two hours and some exports, and it ends with a pilot proposal built on their own numbers.

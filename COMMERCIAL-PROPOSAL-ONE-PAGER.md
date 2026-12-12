@@ -1,7 +1,7 @@
 # Vajra × Aelum — One-page commercial partnership proposal
 
 **Proposed positioning:** **Vajra — Enterprise AI Workforce, powered by Aelum**  
-**Status:** Confidential discussion draft · 9 December 2026
+**Status:** Confidential discussion draft · 12 December 2026
 
 ## The proposal
 
@@ -42,7 +42,7 @@ Start with a **90-day non-exclusive alliance**. Vajra retains platform IP and pr
 | Custom integrations | 30% | 70% |
 | Platform support | 70% | 30% |
 
-**Pilot fee hypothesis:** ₹5–10 lakh for a tightly scoped 8–12 week engagement. All figures are negotiable and subject to final workshare, net-revenue definitions, taxes, costs and signed SOW.
+**Pilot fee hypothesis:** US$5,400–11,000 for a tightly scoped 8–12 week engagement. All figures are negotiable and subject to final workshare, net-revenue definitions, taxes, costs and signed SOW.
 
 ## Proposed next step
 

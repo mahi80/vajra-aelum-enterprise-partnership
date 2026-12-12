@@ -69,7 +69,7 @@ Do not use targets as achieved results. Record sample size, case complexity, exc
 
 ## Commercial options
 
-A fixed-fee pilot is preferred so both parties know the scope. Indicative planning range: **₹5–10 lakh** for a defined 8–12 week engagement, subject to data readiness, integration complexity, deployment/security requirements and the final SOW. A smaller internal proof-of-concept may be separately scoped.
+A fixed-fee pilot is preferred so both parties know the scope. Indicative planning range: **US$5,400–11,000** for a defined 8–12 week engagement, subject to data readiness, integration complexity, deployment/security requirements and the final SOW. A smaller internal proof-of-concept may be separately scoped.
 
 Suggested payment milestones (negotiable):
 - 30% on kickoff and approved scope.
